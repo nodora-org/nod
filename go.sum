@@ -12,5 +12,5 @@ golang.org/x/mod v0.40.0 h1:hUv+3cXcdRHz08UmSiOob7sadHig73uo5bkXxQ/tvUs=
 golang.org/x/mod v0.40.0/go.mod h1:0/weTWkPWGBikyTWAX3dkjVztMmBA5hM0DH6BElSupE=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
-nodora.org/nodora v0.3.0 h1:7NpeLDfQG8Q7RCTwlvMdAX8OfG9+QzdE30W6EXvZ6tg=
-nodora.org/nodora v0.3.0/go.mod h1:zfo/SaETbokwq589DBJW/Bmyqm0EsnhHnoy4fTJXxvc=
+nodora.org/nodora v0.4.1 h1:JqNmHbWcaIbSgdnx9wdhx8uJsrXdEtw+IdoP9+WceA4=
+nodora.org/nodora v0.4.1/go.mod h1:zfo/SaETbokwq589DBJW/Bmyqm0EsnhHnoy4fTJXxvc=
